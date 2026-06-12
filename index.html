@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="Go2Rent — Plataforma que conecta Anfitriones y Huéspedes para reservas flexibles por hora, noche o varios días. Sin comisiones, multi-moneda y 100% gratis." />
+<meta name="theme-color" content="#93334A" />
+<title>Go2Rent — Alquileres flexibles sin comisiones</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700;9..144,800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="icon" href="../assets/icons/app_icon.png" />
+<link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+
+<!-- ============ NAVBAR ============ -->
+<header class="nav" id="nav">
+  <div class="container nav-inner">
+    <a href="#top" class="brand" aria-label="Go2Rent inicio">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="28" height="28">
+          <defs>
+            <linearGradient id="lg1" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#EFA765"/>
+              <stop offset="60%" stop-color="#DD6160"/>
+              <stop offset="100%" stop-color="#93334A"/>
+            </linearGradient>
+          </defs>
+          <path fill="url(#lg1)" d="M16 2 L29 12 V28 a2 2 0 0 1-2 2 H20 V20 H12 V30 H5 a2 2 0 0 1-2-2 V12 Z"/>
+        </svg>
+      </span>
+      <span class="brand-name">Go2Rent</span>
+    </a>
+    <nav class="nav-links" aria-label="Navegación principal">
+      <a href="#que-es">Qué es</a>
+      <a href="#funciones">Funciones</a>
+      <a href="#capacidades">Capacidades</a>
+      <a href="#como-funciona">Cómo funciona</a>
+      <a href="#beneficios">Beneficios</a>
+      <a href="#legal">Legal</a>
+    </nav>
+    <a href="#descargar" class="btn btn-primary nav-cta">Descargar</a>
+    <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <a href="#que-es">Qué es</a>
+    <a href="#funciones">Funciones</a>
+    <a href="#capacidades">Capacidades</a>
+    <a href="#como-funciona">Cómo funciona</a>
+    <a href="#beneficios">Beneficios</a>
+    <a href="#legal">Legal</a>
+    <a href="#descargar" class="btn btn-primary">Descargar app</a>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <div class="hero-bg" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="grid-overlay"></div>
+  </div>
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <span class="eyebrow">
+        <span class="eyebrow-dot"></span>
+        100% gratis · Sin comisiones · Multi-moneda
+      </span>
+      <h1 class="hero-title">
+        Alquila <em>por hora</em>, <em>por noche</em> o <em>por mes.</em><br/>
+        Sin intermediarios. Sin comisiones.
+      </h1>
+      <p class="hero-sub">
+        Go2Rent conecta Anfitriones y Huéspedes directamente. Publica tu propiedad,
+        gestiona reservas por hora, por noche o contratos de renta mensual,
+        conversa con tus huéspedes y cobra a tu manera — todo desde una sola app.
+      </p>
+      <div class="hero-cta">
+        <a href="#descargar" class="btn btn-primary btn-lg">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 3v13m0 0l-4-4m4 4l4-4M5 21h14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Descargar la app
+        </a>
+        <a href="#como-funciona" class="btn btn-ghost btn-lg">Cómo funciona →</a>
+      </div>
+    </div>
+
+    <div class="hero-visual" aria-hidden="true">
+      <div class="phone">
+        <div class="phone-notch"></div>
+        <div class="phone-screen">
+          <div class="ps-status">
+            <span>9:41</span>
+            <span>●●●●</span>
+          </div>
+
+          <div class="ps-greet">
+            <div>
+              <strong>Hola, María</strong>
+              <span>12 propiedades disponibles</span>
+            </div>
+            <div class="ps-bell">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M10 21a2 2 0 0 0 4 0" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+              <span class="ps-badge"></span>
+            </div>
+          </div>
+
+          <div class="ps-search">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="m20 20-3-3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            <span>Buscar propiedades, ubicaciones…</span>
+          </div>
+
+          <div class="ps-chips">
+            <span class="ps-chip active">Todos</span>
+            <span class="ps-chip">Apartamentos</span>
+            <span class="ps-chip">Playa</span>
+            <span class="ps-chip">Casas</span>
+          </div>
+
+          <div class="ps-section">
+            <strong>Propiedades Destacadas</strong>
+            <span>Ver todo</span>
+          </div>
+
+          <div class="ps-card ps-card-1">
+            <div class="ps-card-img">
+              <span class="ps-rate">★ 4.9</span>
+              <span class="ps-heart">♡</span>
+            </div>
+            <div class="ps-card-meta">
+              <strong>Loft céntrico</strong>
+              <span class="ps-loc">📍 La Habana, Cuba</span>
+              <span class="ps-price">$ 45 USD <em>/noche</em></span>
+            </div>
+          </div>
+
+          <div class="ps-card ps-card-2">
+            <div class="ps-card-img alt">
+              <span class="ps-rate">★ 4.8</span>
+              <span class="ps-heart">♡</span>
+            </div>
+            <div class="ps-card-meta">
+              <strong>Casa frente al mar</strong>
+              <span class="ps-loc">📍 Varadero, Cuba</span>
+              <span class="ps-price">$ 1500 USD <em>/mes</em></span>
+            </div>
+          </div>
+
+          <div class="ps-tabbar">
+            <div class="ps-tab active">
+              <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2"/><path d="m15 9-4 2-2 4 4-2 2-4Z" fill="currentColor"/></svg>
+              <span>Explorar</span>
+            </div>
+            <div class="ps-tab">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M12 21s-7-4.5-7-11a5 5 0 0 1 9-3 5 5 0 0 1 9 3c0 6.5-7 11-7 11Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+              <span>Guardados</span>
+            </div>
+            <div class="ps-tab">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M21 12c0 4.97-4.03 9-9 9-1.6 0-3.1-.42-4.4-1.15L3 21l1.16-4.55C3.42 15.13 3 13.62 3 12c0-4.97 4.03-9 9-9s9 4.03 9 9Z" stroke="currentColor" stroke-width="2"/></svg>
+              <span>Mensajes</span>
+            </div>
+            <div class="ps-tab">
+              <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="16" rx="2" stroke="currentColor" stroke-width="2"/><path d="M3 9h18M8 3v4M16 3v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+              <span>Reservas</span>
+            </div>
+            <div class="ps-tab">
+              <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="4" stroke="currentColor" stroke-width="2"/><path d="M4 21a8 8 0 0 1 16 0" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+              <span>Perfil</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MARQUEE ============ -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Reserva por hora, noche o mes</span><span>·</span>
+    <span>Contratos de renta mensual</span><span>·</span>
+    <span>Paquetes de horas</span><span>·</span>
+    <span>0% comisión</span><span>·</span>
+    <span>Multi-moneda</span><span>·</span>
+    <span>Propiedades destacadas</span><span>·</span>
+    <span>Mensajería con imágenes</span><span>·</span>
+    <span>Reseñas verificadas</span><span>·</span>
+    <span>Reserva por hora, noche o mes</span><span>·</span>
+    <span>Contratos de renta mensual</span><span>·</span>
+    <span>Paquetes de horas</span><span>·</span>
+    <span>0% comisión</span><span>·</span>
+    <span>Multi-moneda</span><span>·</span>
+    <span>Propiedades destacadas</span><span>·</span>
+    <span>Mensajería con imágenes</span><span>·</span>
+    <span>Reseñas verificadas</span><span>·</span>
+  </div>
+</div>
+
+<!-- ============ ¿QUÉ ES? ============ -->
+<section class="section" id="que-es">
+  <div class="container two-col">
+    <div>
+      <span class="section-tag">¿Qué es Go2Rent?</span>
+      <h2 class="section-title">Una plataforma tecnológica que <em>conecta personas</em>, no un intermediario que se queda con tu dinero.</h2>
+    </div>
+    <div>
+      <p class="lede">
+        Go2Rent es una app móvil que pone en contacto a Anfitriones que publican
+        propiedades en alquiler con Huéspedes que buscan alojamiento temporal.
+        Actuamos exclusivamente como intermediario tecnológico — no somos
+        agencia inmobiliaria, ni administradora, ni aseguradora.
+      </p>
+      <p class="lede">
+        No procesamos pagos ni custodiamos fondos: tú y la otra parte acuerdan
+        el medio de pago directamente. Eso significa <strong>cero comisiones</strong>,
+        <strong>cero intermediarios</strong> y <strong>control total</strong> sobre la transacción.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FUNCIONES ============ -->
+<section class="section section-tint" id="funciones">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-tag">Funciones</span>
+      <h2 class="section-title">Todo lo que necesitas, en una sola app.</h2>
+      <p class="section-sub">Desde la búsqueda hasta la reseña final — Go2Rent cubre cada paso del alquiler temporal.</p>
+    </div>
+
+    <div class="feat-grid">
+      <article class="feat">
+        <div class="feat-icon"><svg viewBox="0 0 24 24"><path d="M3 12 12 3l9 9M5 10v10h14V10" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></div>
+        <h3>Publica tu propiedad</h3>
+        <p>Anuncios con galería, descripción, comodidades, reglas y precios. Edita en cualquier momento desde el panel de anfitrión, con ganancias estimadas visibles.</p>
+      </article>
+
+      <article class="feat">
+        <div class="feat-icon"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3-3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div>
+        <h3>Búsqueda con mapa y fechas</h3>
+        <p>Explora destinos, filtra por categoría, modalidad, rango de fechas, moneda y precio. El mapa se centra en tu ubicación cuando otorgas permiso.</p>
+      </article>
+
+      <article class="feat">
+        <div class="feat-icon"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 9h18M8 3v4M16 3v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div>
+        <h3>3 modalidades de reserva</h3>
+        <p>Por hora con paquetes de tarifas escalonadas, por noche para estancias multi-noche, o mensual con contrato de renta. Una sola app cubre cada caso.</p>
+      </article>
+
+      <article class="feat">
+        <div class="feat-icon"><svg viewBox="0 0 24 24"><path d="M4 4h12l4 4v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M16 4v4h4M8 13h8M8 17h5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div>
+        <h3>Contratos de renta mensual</h3>
+        <p>Crea contratos con depósito, meses mínimos y días de aviso. Soporta contratos indefinidos, terminación con aviso y facturas mensuales dentro de la app.</p>
+      </article>
+
+      <article class="feat">
+        <div class="feat-icon"><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.9L22 10l-5.5 4.8L18.2 22 12 18l-6.2 4 1.7-7.2L2 10l7.1-1.1L12 2Z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></div>
+        <h3>Propiedades destacadas</h3>
+        <p>Los anfitriones pueden destacar sus anuncios en el carrusel principal del home para ganar más visibilidad ante los huéspedes.</p>
+      </article>
+
+      <article class="feat">
+        <div class="feat-icon"><svg viewBox="0 0 24 24"><path d="M21 12c0 4.97-4.03 9-9 9-1.6 0-3.1-.42-4.4-1.15L3 21l1.16-4.55C3.42 15.13 3 13.62 3 12c0-4.97 4.03-9 9-9s9 4.03 9 9Z" fill="none" stroke="currentColor" stroke-width="2"/></svg></div>
+        <h3>Mensajería con imágenes</h3>
+        <p>Chatea con Anfitriones o Huéspedes dentro de la app. Envía texto e imágenes para resolver dudas antes de reservar.</p>
+      </article>
+
+      <article class="feat">
+        <div class="feat-icon"><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.9L22 10l-5.5 4.8L18.2 22 12 18l-6.2 4 1.7-7.2L2 10l7.1-1.1L12 2Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></div>
+        <h3>Reseñas y calificaciones</h3>
+        <p>Construye reputación con reseñas verificadas tras la estadía. Lee opiniones reales antes de decidir.</p>
+      </article>
+
+      <article class="feat">
+        <div class="feat-icon"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-7-11a5 5 0 0 1 9-3 5 5 0 0 1 9 3c0 6.5-7 11-7 11Z" stroke="currentColor" stroke-width="2" fill="none" stroke-linejoin="round"/></svg></div>
+        <h3>Favoritos</h3>
+        <p>Guarda anuncios que te interesan y vuelve a ellos cuando estés listo para reservar. Tu lista te acompaña en cada sesión.</p>
+      </article>
+
+      <article class="feat">
+        <div class="feat-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 12h8M12 8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div>
+        <h3>Multi-moneda</h3>
+        <p>Publica y reserva en USD, EUR, MXN, COP, ARS y muchas más. Filtra por moneda y compara precios sin conversiones manuales.</p>
+      </article>
+
+      <article class="feat">
+        <div class="feat-icon"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div>
+        <h3>Reservas y notificaciones</h3>
+        <p>Aprueba, rechaza, cancela y haz seguimiento de cada reserva. Avisos push en tiempo real para confirmaciones, mensajes y cambios.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CAPACIDADES ============ -->
+<section class="section" id="capacidades">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-tag">Capacidades</span>
+      <h2 class="section-title">Diseñada para Anfitriones <em>y</em> Huéspedes.</h2>
+      <p class="section-sub">Cada rol tiene herramientas propias — pero puedes ser ambos con la misma cuenta.</p>
+    </div>
+
+    <div class="cap-grid">
+      <div class="cap-card">
+        <header>
+          <span class="cap-tag">Como Anfitrión</span>
+          <h3>Convierte tu propiedad en ingresos.</h3>
+        </header>
+        <ul class="cap-list">
+          <li>Crea anuncios con galería, mapa y detalles personalizados.</li>
+          <li>Define precio por noche, paquetes de horas con tarifas escalonadas o renta mensual.</li>
+          <li>Configura comodidades, reglas de la casa y políticas de cancelación.</li>
+          <li>Acepta o rechaza solicitudes de reserva.</li>
+          <li>Crea contratos de renta mensual con depósito, meses mínimos y días de aviso.</li>
+          <li>Genera facturas mensuales y registra pagos del contrato de renta.</li>
+          <li>Destaca tu propiedad en el carrusel del home para ganar visibilidad.</li>
+          <li>Conversa con huéspedes antes, durante y después de la estadía.</li>
+          <li>Consulta tus ganancias estimadas y el historial de reservas.</li>
+          <li>Recibe calificaciones que construyen tu reputación.</li>
+          <li>Pausa o elimina anuncios cuando lo necesites.</li>
+        </ul>
+      </div>
+
+      <div class="cap-card alt">
+        <header>
+          <span class="cap-tag">Como Huésped</span>
+          <h3>Encuentra el lugar perfecto en minutos.</h3>
+        </header>
+        <ul class="cap-list">
+          <li>Busca por categoría, ciudad, modalidad, rango de fechas o rango de precio.</li>
+          <li>Explora con mapa interactivo centrado en tu zona.</li>
+          <li>Filtra por moneda y compara propiedades.</li>
+          <li>Guarda en favoritos lo que te gusta.</li>
+          <li>Reserva por hora, por noche o solicita una renta mensual.</li>
+          <li>Firma contratos de renta mensual con depósito y facturas dentro de la app.</li>
+          <li>Conversa con el anfitrión y resuelve dudas antes de confirmar.</li>
+          <li>Cancela según la política del anuncio o da aviso de terminación del contrato.</li>
+          <li>Califica y deja reseña tras tu estadía.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CÓMO FUNCIONA ============ -->
+<section class="section section-dark" id="como-funciona">
+  <div class="container">
+    <div class="section-head light">
+      <span class="section-tag">Cómo funciona</span>
+      <h2 class="section-title">De la búsqueda a la reseña en <em>cuatro pasos</em>.</h2>
+    </div>
+
+    <ol class="steps">
+      <li>
+        <span class="step-num">01</span>
+        <h3>Crea tu cuenta</h3>
+        <p>Regístrate con correo o Google. Personaliza tu perfil con foto, nombre y datos de contacto. Listo en menos de un minuto.</p>
+      </li>
+      <li>
+        <span class="step-num">02</span>
+        <h3>Busca o publica</h3>
+        <p>Como huésped, encuentra el lugar ideal con filtros de fecha, moneda y mapa. Como anfitrión, publica tu propiedad y elige la modalidad: por hora con paquetes, por noche o renta mensual con contrato.</p>
+      </li>
+      <li>
+        <span class="step-num">03</span>
+        <h3>Conversa y confirma</h3>
+        <p>Habla con la otra parte por el chat de la app y acuerden los detalles. <strong>Los pagos ocurren fuera de la app</strong> — efectivo, transferencia o la plataforma que prefieran. Go2Rent no cobra ni custodia fondos.</p>
+      </li>
+      <li>
+        <span class="step-num">04</span>
+        <h3>Disfruta y reseña</h3>
+        <p>Hospédate con tranquilidad. Al final, deja una reseña honesta para ayudar a la comunidad y construir tu reputación.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ BENEFICIOS ============ -->
+<section class="section" id="beneficios">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-tag">Beneficios</span>
+      <h2 class="section-title">Por qué la gente elige Go2Rent.</h2>
+    </div>
+    <div class="ben-grid">
+      <div class="ben">
+        <div class="ben-icon"><svg viewBox="0 0 24 24"><path d="M5 19 19 5M8 8a2 2 0 1 0 0-4 2 2 0 0 0 0 4Zm8 12a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div>
+        <h3>Sin comisiones</h3>
+        <p>Go2Rent no cobra a anfitriones ni huéspedes. La plataforma es completamente gratuita.</p>
+      </div>
+      <div class="ben">
+        <div class="ben-icon"><svg viewBox="0 0 24 24"><path d="M3 7h14m0 0-3-3m3 3-3 3M21 17H7m0 0 3 3m-3-3 3-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <h3>Pagos directos</h3>
+        <p>Tú y la otra parte deciden el medio de pago — efectivo, transferencia o la plataforma que prefieran.</p>
+      </div>
+      <div class="ben">
+        <div class="ben-icon"><svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 0 1 15-6.7L21 8M21 3v5h-5M21 12a9 9 0 0 1-15 6.7L3 16M3 21v-5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <h3>Flexibilidad real</h3>
+        <p>Reserva por hora, por noche o renta por mes con contratos flexibles. Una sola app cubre estadías cortas, multi-noche y arriendos largos.</p>
+      </div>
+      <div class="ben">
+        <div class="ben-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18" fill="none" stroke="currentColor" stroke-width="2"/></svg></div>
+        <h3>Multi-moneda</h3>
+        <p>Publica y reserva en la moneda local de cualquier país. Filtros y conversiones integradas.</p>
+      </div>
+      <div class="ben">
+        <div class="ben-icon"><svg viewBox="0 0 24 24"><path d="M12 2 4 6v6c0 5 3.5 9.4 8 10 4.5-.6 8-5 8-10V6l-8-4Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="m9 12 2 2 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <h3>Privacidad por diseño</h3>
+        <p>Cifrado TLS, contraseñas hasheadas, RLS en base de datos y mínima recolección de datos.</p>
+      </div>
+      <div class="ben">
+        <div class="ben-icon"><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.9L22 10l-5.5 4.8L18.2 22 12 18l-6.2 4 1.7-7.2L2 10l7.1-1.1L12 2Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></div>
+        <h3>Comunidad confiable</h3>
+        <p>Sistema de reseñas, reportes y moderación que premia a usuarios responsables.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="section section-tint" id="faq">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-tag">Preguntas frecuentes</span>
+      <h2 class="section-title">Lo que necesitas saber antes de empezar.</h2>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>¿Go2Rent cobra alguna comisión?</summary>
+        <p>No. Actualmente la app es 100% gratuita para Anfitriones y Huéspedes. Sin comisiones, sin tarifas de servicio, sin cargos por reserva.</p>
+      </details>
+      <details>
+        <summary>¿Quién procesa los pagos?</summary>
+        <p>Nadie dentro de la app — Go2Rent no procesa pagos ni custodia fondos. El Anfitrión y el Huésped acuerdan directamente el medio de pago (efectivo, transferencia, otra plataforma).</p>
+      </details>
+      <details>
+        <summary>¿Cómo se garantiza la seguridad de los datos?</summary>
+        <p>Cifrado TLS/SSL en tránsito, contraseñas con hash, Row Level Security en la base de datos y tokens de autenticación almacenados de forma segura en el dispositivo.</p>
+      </details>
+      <details>
+        <summary>¿Puedo cancelar una reserva?</summary>
+        <p>Sí. Las políticas de cancelación las define cada Anfitrión en su anuncio. Cualquier devolución de dinero la acuerdan directamente las partes.</p>
+      </details>
+      <details>
+        <summary>¿Qué modalidades de alquiler hay?</summary>
+        <p>Tres: <strong>por hora</strong> (con paquetes de tarifas escalonadas según horas), <strong>por noche</strong> (una o varias noches) o <strong>mensual</strong> (con contrato de renta, depósito, meses mínimos y días de aviso). Cada anuncio define su modalidad al publicarse.</p>
+      </details>
+      <details>
+        <summary>¿Qué es un contrato de renta mensual?</summary>
+        <p>Es un acuerdo dentro de la app entre Anfitrión y Huésped para arriendos de larga duración. Permite definir depósito, meses mínimos, días de aviso para terminación y contratos indefinidos. Go2Rent genera el seguimiento de facturas mensuales en la app, pero <strong>los pagos siguen ocurriendo fuera de la app</strong> — Go2Rent no procesa ni custodia fondos.</p>
+      </details>
+      <details>
+        <summary>¿Cómo funcionan los paquetes de horas?</summary>
+        <p>El Anfitrión define varias tarifas escalonadas según la cantidad de horas (por ejemplo: 3h, 6h, 12h). El Huésped elige el paquete que mejor le sirve al reservar, sin pagar por horas que no necesita.</p>
+      </details>
+      <details>
+        <summary>¿Puedo ser Anfitrión y Huésped a la vez?</summary>
+        <p>Sí. Con una misma cuenta puedes publicar propiedades y reservar las de otros.</p>
+      </details>
+      <details>
+        <summary>¿Es necesaria verificación de identidad?</summary>
+        <p>No. Go2Rent no realiza KYC ni solicita documentos oficiales. Los usuarios son responsables de la veracidad de la información que proporcionan.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DOWNLOAD ============ -->
+<section class="section section-cta" id="descargar">
+  <div class="container cta-inner">
+    <h2>Empieza hoy. Es gratis.</h2>
+    <p>Descarga Go2Rent en tu dispositivo y publica tu primer anuncio o reserva tu primera estancia en minutos.</p>
+    <div class="store-row">
+      <!-- <a class="store-btn" href="#" aria-label="Descargar en App Store">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M16.4 12.4c0-2.2 1.8-3.3 1.9-3.4-1-1.5-2.6-1.7-3.2-1.7-1.4-.1-2.6.8-3.3.8-.7 0-1.7-.8-2.9-.8-1.5 0-2.8.9-3.6 2.2-1.5 2.7-.4 6.6 1.1 8.8.7 1 1.6 2.2 2.7 2.2 1.1 0 1.5-.7 2.8-.7s1.7.7 2.9.7c1.2 0 1.9-1 2.7-2 .8-1.1 1.2-2.2 1.2-2.3-.1 0-2.3-.9-2.3-3.8ZM14.6 6c.6-.7 1-1.7.9-2.7-.9.1-2 .6-2.6 1.3-.6.6-1.1 1.6-1 2.6 1 .1 2.1-.5 2.7-1.2Z"/></svg>
+        <span><small>Descarga en</small><br/>App Store</span>
+      </a> -->
+      <a class="store-btn" href="#" aria-label="Disponible en Google Play">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M3.6 2.4c-.4.4-.6.9-.6 1.5v16.2c0 .6.2 1.2.6 1.5l9.1-9.1L3.6 2.4Zm10.3 7.5L16.6 7l-11-6.4 8.3 9.3Zm0 4.2-8.3 9.3 11-6.4-2.7-2.9Zm6-6.1-2.7 1.5L14 12l3.2 2.5 2.7 1.5c.9-.5 1.4-1.2 1.4-2s-.5-1.5-1.4-2Z"/></svg>
+        <span><small>Disponible en</small><br/>Google Play</span>
+      </a>
+    </div>
+    <p class="cta-foot">¿Eres anfitrión? Publica gratis. ¿Buscas estadía? Reserva sin comisión.</p>
+  </div>
+</section>
+
+<!-- ============ LEGAL ============ -->
+<section class="section section-legal" id="legal">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-tag">Documentos legales</span>
+      <h2 class="section-title">Términos y privacidad — sin letra pequeña oculta.</h2>
+      <p class="section-sub">Texto completo, tal como aparece en la app. Última actualización: 1 de junio de 2026.</p>
+    </div>
+
+    <div class="legal-tabs" role="tablist">
+      <button class="legal-tab active" role="tab" aria-selected="true" data-tab="tos">Términos de Servicio</button>
+      <button class="legal-tab" role="tab" aria-selected="false" data-tab="pp">Política de Privacidad</button>
+    </div>
+
+    <article class="legal-panel active" id="tab-tos" role="tabpanel" aria-labelledby="tos">
+      <header class="legal-header">
+        <h3>Términos de Servicio de Go2Rent</h3>
+        <span class="legal-date">Última actualización: 1 de junio de 2026</span>
+      </header>
+      <div class="legal-body" id="tos-body"></div>
+    </article>
+
+    <article class="legal-panel" id="tab-pp" role="tabpanel" aria-labelledby="pp" hidden>
+      <header class="legal-header">
+        <h3>Política de Privacidad de Go2Rent</h3>
+        <span class="legal-date">Última actualización: 1 de junio de 2026</span>
+      </header>
+      <div class="legal-body" id="pp-body"></div>
+    </article>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container footer-grid">
+    <div>
+      <a href="#top" class="brand">
+        <span class="brand-mark">
+          <svg viewBox="0 0 32 32" width="24" height="24">
+            <path fill="url(#lg1)" d="M16 2 L29 12 V28 a2 2 0 0 1-2 2 H20 V20 H12 V30 H5 a2 2 0 0 1-2-2 V12 Z"/>
+          </svg>
+        </span>
+        <span class="brand-name">Go2Rent</span>
+      </a>
+      <p class="footer-tag">Alquileres flexibles, directos y sin comisiones.</p>
+    </div>
+    <div>
+      <h4>Producto</h4>
+      <a href="#funciones">Funciones</a>
+      <a href="#capacidades">Capacidades</a>
+      <a href="#como-funciona">Cómo funciona</a>
+      <a href="#beneficios">Beneficios</a>
+    </div>
+    <div>
+      <h4>Recursos</h4>
+      <a href="#faq">FAQ</a>
+      <a href="#legal">Términos</a>
+      <a href="#legal">Privacidad</a>
+    </div>
+    <div>
+      <h4>Contacto</h4>
+      <a href="mailto:support.go2rent@gmail.com">support.go2rent@gmail.com</a>
+    </div>
+  </div>
+  <div class="footer-bottom container">
+    <span>© 2026 Go2Rent. Todos los derechos reservados.</span>
+    <span><a href="mailto:support.go2rent@gmail.com">support.go2rent@gmail.com</a></span>
+  </div>
+</footer>
+
+<script src="./app.js"></script>
+</body>
+</html>
